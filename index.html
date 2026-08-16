@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>For Prassu ❤️ — From Ramya</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Playfair+Display:wght@500;600&family=Poppins:wght@400;500;600&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#542c45;background:#fff7fb;font-family:Poppins,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#e9a8c4 1px,transparent 1px);background-size:18px 18px}
+.hidden{display:none!important}.screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:25px}
+.card{width:min(920px,94vw);background:rgba(255,255,255,.82);backdrop-filter:blur(12px);border:1px solid #fff;box-shadow:0 25px 80px rgba(154,75,112,.15);border-radius:32px;padding:36px;text-align:center}
+h1,h2{font-family:"Playfair Display",serif}.script{font-family:Caveat,cursive}.small{font-size:.9rem;opacity:.75}
+button{border:0;border-radius:999px;padding:13px 23px;background:#d86d9c;color:white;font-weight:600;cursor:pointer;box-shadow:0 8px 20px #d86d9c40;transition:.2s}button:hover{transform:translateY(-2px)}
+input{width:min(330px,90%);padding:14px 18px;border-radius:999px;border:1px solid #efc8d9;outline:none;text-align:center;font-size:1rem;background:#fff}
+.heart{position:fixed;z-index:10;animation:float 5s linear forwards;pointer-events:none}@keyframes float{from{transform:translateY(0) scale(.7);opacity:0}15%{opacity:1}to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.hero{min-height:100vh;text-align:center;padding:75px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(145deg,#fff1f7,#fdf8ff 55%,#fff0f2)}
+.hero h1{font-size:clamp(3rem,10vw,7rem);margin:10px 0}.hero p{font-size:1.1rem}.pill{display:inline-block;padding:8px 14px;border-radius:999px;background:#ffe0ed;color:#a13d6b}
+section{padding:70px 20px;max-width:1100px;margin:auto}.title{text-align:center;margin-bottom:35px}.title h2{font-size:2.4rem;margin:5px}
+.envelopes,.gifts,.keys,.memories{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.envelope,.gift,.key,.memory{background:white;border-radius:24px;padding:25px;min-height:170px;box-shadow:0 12px 35px #9c56751a;cursor:pointer;transition:.25s;border:1px solid #f7dce8}
+.envelope:hover,.gift:hover,.key:hover,.memory:hover{transform:translateY(-7px) rotate(-1deg)}
+.envelope .icon,.gift .icon,.key .icon{font-size:3rem}.memory{min-height:280px;display:flex;align-items:end;justify-content:center;background:#fffafc;background-size:cover;background-position:center;overflow:hidden;position:relative}
+.memory span{background:#fff;padding:7px 12px;border-radius:12px;font-size:.85rem}
+.modal{position:fixed;inset:0;background:#3f1f323d;backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px;z-index:30}.modalbox{max-width:620px;width:100%;background:#fffafc;border-radius:30px;padding:35px;box-shadow:0 30px 100px #3b163555;text-align:center}
+.digital-letter{background:linear-gradient(145deg,#fffaf0,#fff6f9);border:1px solid #f1d7df;border-radius:22px;padding:30px 24px;box-shadow:inset 0 0 35px #e7b9c522,0 15px 35px #8e496318;text-align:left;position:relative;overflow:hidden}
+.digital-letter:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0,transparent 33px,#e9cfd933 34px);pointer-events:none}
+.handwriting{font-family:Caveat,cursive;font-size:1.55rem;line-height:1.38;position:relative;z-index:1;color:#5a3046}
+.love-art{font-family:"Courier New",monospace;font-size:clamp(.54rem,1.8vw,.9rem);line-height:1.25;white-space:pre;overflow-x:auto;text-align:center;color:#d04d85;margin:20px auto}
+
+.letter{font-family:Caveat,cursive;font-size:1.5rem;line-height:1.35;text-align:left;background:#fff7df;padding:28px;border-radius:8px;box-shadow:inset 0 0 25px #cfae6a22}
+.cake-wrap{text-align:center}.cake{position:relative;width:230px;height:150px;margin:50px auto 25px}.cake .base{position:absolute;bottom:0;left:10px;width:210px;height:90px;border-radius:12px 12px 25px 25px;background:#f3a2bd}.cake .cream{position:absolute;bottom:70px;left:10px;width:210px;height:35px;border-radius:20px;background:#fff}.candle{position:absolute;bottom:102px;width:15px;height:60px;background:#f8c1d8;border-radius:7px;left:108px}.flame{position:absolute;bottom:155px;left:108px;font-size:28px;cursor:pointer;animation:flicker .35s infinite alternate}@keyframes flicker{to{transform:scale(1.12) rotate(2deg)}}
+.gallery .memory{background-size:cover;background-position:center}.note{background:#fff1f6;border-left:5px solid #d86d9c;padding:15px 18px;border-radius:12px;text-align:left}
+footer{text-align:center;padding:50px 20px 80px;font-family:Caveat,cursive;font-size:1.5rem}
+
+.keychain-stage{display:flex;justify-content:center;align-items:center;min-height:330px;position:relative}
+.keychain{position:relative;width:300px;height:240px;cursor:pointer;filter:drop-shadow(0 18px 20px #8b416322);transition:.35s}
+.keychain:hover{transform:translateY(-6px) rotate(-1deg)}
+.ring{position:absolute;left:108px;top:5px;width:84px;height:84px;border:12px solid #d7a3b8;border-radius:50%;box-shadow:inset 0 0 0 5px #fbe7ef}
+.chain{position:absolute;left:143px;top:75px;width:14px;height:55px;border-left:6px dotted #c48ba5}
+.charm{position:absolute;top:125px;width:100px;height:100px;border-radius:50% 50% 45% 45%;display:flex;align-items:center;justify-content:center;font-size:46px;box-shadow:0 12px 25px #7b355022;border:5px solid #fff}
+.charm.left{left:35px;background:linear-gradient(145deg,#ffd4e5,#f3a4c4);transform:rotate(-7deg)}
+.charm.right{right:35px;background:linear-gradient(145deg,#e8d9ff,#c8b0ee);transform:rotate(7deg)}
+.charm:after{content:"";position:absolute;top:-18px;width:25px;height:25px;border:5px solid #d7a3b8;border-radius:50%;background:#fff5fa}
+.keychain-name{font-family:Caveat,cursive;font-size:1.7rem;margin-top:5px}
+.keychain-caption{max-width:600px;margin:0 auto;line-height:1.7}
+.unlock-pop{animation:keypop .65s ease-out}@keyframes keypop{0%{transform:scale(.5);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+
+
+.handwritten-letter{background:linear-gradient(180deg,#fffdf5,#fff8e9);border:1px solid #ead9b7;border-radius:12px;padding:32px 28px;max-width:760px;margin:20px auto;text-align:left;box-shadow:0 18px 45px rgba(100,65,45,.12);position:relative}
+.handwritten-letter:before{content:"";position:absolute;inset:18px;border:1px dashed #e5cfa8;border-radius:8px;pointer-events:none}
+.handwritten-letter h3{font-family:Caveat,cursive;font-size:2.4rem;text-align:center;margin:0 0 18px;color:#9b4b70}
+.handwritten-text{position:relative;z-index:1;font-family:Caveat,cursive;font-size:1.55rem;line-height:1.45;color:#613b4c}
+.love-art{position:relative;z-index:1;white-space:pre;overflow-x:auto;text-align:center;font-family:monospace;font-size:clamp(8px,1.65vw,15px);line-height:1.25;color:#d65f93;margin:20px 0;padding:8px}
+.letter-sign{font-family:Caveat,cursive;font-size:2rem;text-align:right;margin-top:20px;color:#9b4b70;position:relative;z-index:1}
+
+
+.crochet-section{position:relative}
+.bouquet-card{background:linear-gradient(145deg,#fffafd,#fff4f8);border:1px solid #f2d7e3;border-radius:30px;padding:28px;box-shadow:0 18px 45px #8e496318;overflow:hidden}
+.bouquet-stage{height:410px;display:flex;justify-content:center;align-items:flex-end;position:relative;cursor:pointer}
+.bouquet-wrap{position:relative;width:330px;height:380px;filter:drop-shadow(0 18px 20px #8d496322);transition:.4s}
+.bouquet-wrap:hover{transform:translateY(-7px) rotate(-1deg)}
+.crochet-flower{position:absolute;width:88px;height:88px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 10px 18px #7b35501f;border:5px dashed rgba(255,255,255,.9);background:radial-gradient(circle,#ffd96e 0 14%,#f6b1c9 15% 33%,#fff 34% 43%,#ee9fbe 44% 72%,#f9d7e5 73%)}
+.crochet-flower:before{content:"";position:absolute;inset:9px;border:3px dotted rgba(150,80,115,.28);border-radius:50%}
+.flower1{left:32px;top:55px;transform:rotate(-12deg)}.flower2{left:122px;top:20px;transform:scale(1.12)}.flower3{right:28px;top:62px;transform:rotate(11deg)}.flower4{left:83px;top:105px;transform:scale(.9)}.flower5{right:78px;top:112px;transform:scale(.88)}
+.stem{position:absolute;width:8px;height:180px;background:#82a77c;border-radius:8px;transform-origin:top center;bottom:85px;left:160px;z-index:-1}
+.stem.s1{transform:rotate(-22deg)}.stem.s2{transform:rotate(-8deg)}.stem.s3{transform:rotate(18deg)}.stem.s4{transform:rotate(-2deg)}.stem.s5{transform:rotate(10deg)}
+.leaf{position:absolute;width:46px;height:25px;border-radius:100% 0 100% 0;background:#9cbd8c;bottom:145px;z-index:-1}.leaf.l1{left:77px;transform:rotate(-35deg)}.leaf.l2{right:70px;transform:rotate(35deg) scaleX(-1)}.leaf.l3{left:122px;bottom:120px;transform:rotate(12deg)}
+.bouquet-paper{position:absolute;bottom:10px;left:47px;width:235px;height:155px;background:linear-gradient(145deg,#f4bfd2,#df91b2);clip-path:polygon(8% 0,92% 0,100% 100%,0 100%);z-index:2;box-shadow:0 12px 20px #8d496322}
+.bouquet-ribbon{position:absolute;bottom:55px;left:141px;width:50px;height:72px;background:#c96d99;z-index:4;border-radius:5px;box-shadow:0 5px 10px #7d3d5c33}.bouquet-ribbon:after{content:"";position:absolute;bottom:-28px;left:-20px;border:24px solid transparent;border-top-color:#c96d99;transform:rotate(12deg)}.bouquet-ribbon:before{content:"";position:absolute;bottom:-28px;right:-20px;border:24px solid transparent;border-top-color:#c96d99;transform:rotate(-12deg)}
+.bouquet-tag{position:absolute;bottom:25px;right:30px;background:#fff9fc;padding:9px 14px;border-radius:12px;font-family:Caveat,cursive;font-size:1.35rem;transform:rotate(5deg);z-index:5;box-shadow:0 5px 15px #7d3d5c22}
+.bouquet-note{font-family:Caveat,cursive;font-size:1.55rem;line-height:1.35;text-align:center;color:#66334f}
+.bloom{animation:bloom .8s ease both}@keyframes bloom{0%{transform:scale(.2) rotate(-25deg);opacity:0}70%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
+
+
+.heart-messages{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.heart-message{position:relative;background:linear-gradient(145deg,#fff,#fff0f6);border:1px solid #f5d4e1;border-radius:24px;padding:26px 22px;min-height:190px;box-shadow:0 12px 32px #8e496314;cursor:pointer;transition:.25s;overflow:hidden}
+.heart-message:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 18px 40px #8e496325}
+.heart-message .hm-icon{font-size:2.5rem}.heart-message h3{font-family:"Playfair Display",serif}.heart-message p{line-height:1.65;font-size:.92rem}
+.heart-message:after{content:"♡";position:absolute;right:-8px;bottom:-25px;font-size:100px;color:#f7cddd66;font-family:serif}
+
+
+.countdown{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:24px 0}
+.count-box{background:#fff;border:1px solid #f0d3df;border-radius:18px;padding:12px 16px;min-width:76px;box-shadow:0 8px 20px #8e496310}
+.count-box strong{display:block;font-family:"Playfair Display",serif;font-size:1.45rem;color:#b84f7d}
+.count-box span{font-size:.7rem;opacity:.7;text-transform:uppercase;letter-spacing:.08em}
+
+.spark{position:fixed;pointer-events:none;z-index:50;font-size:20px;animation:spark .9s ease-out forwards}@keyframes spark{to{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
+</style>
+</head>
+<body>
+
+<main id="site">
+<header class="hero">
+  <span class="pill">🎂 August 17 • Prassu's Birthday 🎀</span>
+  <h1>Happy Birthday,<br><span class="script">Prassu ❤️</span></h1>
+  <p>From Ramya, with a heart full of love, memories and a million little things I want to tell you.</p>
+<div class="countdown" id="birthdayCountdown">
+  <div class="count-box"><strong id="cdDays">00</strong><span>Days</span></div>
+  <div class="count-box"><strong id="cdHours">00</strong><span>Hours</span></div>
+  <div class="count-box"><strong id="cdMinutes">00</strong><span>Minutes</span></div>
+  <div class="count-box"><strong id="cdSeconds">00</strong><span>Seconds</span></div>
+</div>
+<p id="birthdayStatus" class="small">Counting down to August 17 💗</p>
+
+  <br><button onclick="document.getElementById('candles').scrollIntoView()">Start the surprise 🎁</button>
+</header>
+
+<section id="candles">
+  <div class="title"><span>🕯️</span><h2>Make a wish, birthday girl</h2><p>Close your eyes, make your biggest wish… then blow the candle by tapping the flame.</p></div>
+  <div class="card cake-wrap">
+    <div class="cake"><div class="base"></div><div class="cream"></div><div class="candle"></div><div id="flame" class="flame" onclick="blow()">🔥</div></div>
+    <h2 id="wishText">One wish. A thousand dreams. ✨</h2>
+    <p id="blowMsg" class="small">Tap the flame to blow it out.</p>
+  </div>
+</section>
+
+<section>
+  <div class="title"><span>💌</span><h2>Letters I wish I could put in your hands</h2><p>Open them one by one.</p></div>
+  <div class="envelopes">
+    <div class="envelope" onclick="openLetter('main')"><div class="icon">💌</div><h3>To my Prassu</h3><p>Everything I want you to know.</p></div>
+    <div class="envelope" onclick="openLetter('sad')"><div class="icon">🌷</div><h3>Open when you're sad</h3><p>A little reminder from me.</p></div>
+    <div class="envelope" onclick="openLetter('future')"><div class="icon">🌙</div><h3>For our future selves</h3><p>A promise I hope we keep.</p></div>
+    <div class="envelope" onclick="openLetter('handwritten')"><div class="icon">✍️</div><h3>A handwritten letter</h3><p>Something straight from my heart.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="title"><span>📸</span><h2>Our little memory wall</h2><p>Seven empty polaroids waiting for your favorite pictures.</p></div>
+  <div class="memories gallery">
+    <div class="memory" style="background-image:url('photos/photo1.jpeg')"><span>Memory 01 ❤️</span></div>
+    <div class="memory" style="background-image:url('photos/photo2.jpeg')"><span>Memory 02 💗</span></div>
+    <div class="memory" style="background-image:url('photos/photo3.jpeg')"><span>Memory 03 ✨</span></div>
+    <div class="memory" style="background-image:url('photos/photo4.jpeg')"><span>Memory 04 🌸</span></div>
+    <div class="memory" style="background-image:url('photos/photo5.jpeg')"><span>Memory 05 🎀</span></div>
+    <div class="memory" style="background-image:url('photos/photo6.jpeg')"><span>Memory 06 🥹</span></div>
+    <div class="memory" style="background-image:url('photos/photo7.jpeg')"><span>Memory 07 ❤️</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="title"><span>🔑</span><h2>Keys to our friendship</h2><p>Some things don't need a lock… but they deserve a key.</p></div>
+  <div class="keys">
+    <div class="key" onclick="pop('🔑')"><div class="icon">🔑</div><h3>Key to my secrets</h3><p>You know the parts of me I don't show everyone.</p></div>
+    <div class="key" onclick="pop('💗')"><div class="icon">💗</div><h3>Key to my heart</h3><p>Because you somehow became family.</p></div>
+    <div class="key" onclick="pop('😂')"><div class="icon">😂</div><h3>Key to my laughter</h3><p>Half our memories are probably us laughing at nothing.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="title"><span>🎁</span><h2>The gift box</h2><p>There are three little surprises. Open them gently. 💗</p></div>
+  <div class="gifts">
+    <div class="gift" onclick="gift('🎀','A tiny bracelet for all the days we still have ahead of us.')"><div class="icon">🎀</div><h3>Gift #1</h3><p>Something pretty</p></div>
+    <div class="gift" onclick="gift('🧸','A tiny teddy because sometimes the only correct answer is a hug.')"><div class="icon">🎁</div><h3>Gift #2</h3><p>Something soft</p></div>
+    <div class="gift" onclick="gift('🔑','A friendship keychain — a little symbol that says: you always have a place in my heart.')"><div class="icon">🎁</div><h3>Gift #3</h3><p>Something you keep</p></div>
+  </div>
+</section>
+
+
+
+<section>
+  <div class="title"><span>💗</span><h2>Little messages from my heart</h2><p>Because one letter could never be enough.</p></div>
+  <div class="heart-messages">
+    <div class="heart-message" onclick="messagePop('💌','A little reminder','Prassu, I hope you never forget how loved you are. You deserve the kind of happiness that stays, the kind of people who choose you every day, and all the beautiful things your heart wishes for. And whenever you forget your worth, I will be here to remind you. ❤️')">
+      <div class="hm-icon">💌</div><h3>A little reminder</h3><p>Tap to open...</p>
+    </div>
+    <div class="heart-message" onclick="messagePop('🌷','Thank you','Thank you for coming into my life and making it brighter without even trying. Thank you for listening to my nonsense, understanding my silence, laughing at my stupid jokes, and staying through every version of me. I am genuinely grateful that I get to call you my best friend. 💗')">
+      <div class="hm-icon">🌷</div><h3>Thank you</h3><p>Tap to open...</p>
+    </div>
+    <div class="heart-message" onclick="messagePop('🫂','Whenever you need me','Whenever life feels too heavy, come to me. You do not always have to be strong. You can cry, complain, be angry, or be quiet. I will still be here. You never have to face everything alone. 🫂❤️')">
+      <div class="hm-icon">🫂</div><h3>Whenever you need me</h3><p>Tap to open...</p>
+    </div>
+    <div class="heart-message" onclick="messagePop('🥹','What you mean to me','You are not just someone I made memories with. You are a part of my memories, my happiness, my comfort, and so many of my favorite moments. Some people enter our lives and leave memories behind. You became a memory-maker. 💕')">
+      <div class="hm-icon">🥹</div><h3>What you mean to me</h3><p>Tap to open...</p>
+    </div>
+    <div class="heart-message" onclick="messagePop('🌙','For our future','I do not know where life will take us, but I hope years from now we will still be laughing about the stupid things we did when we were younger and saying, “Remember this?” I want our friendship to survive every distance, every change, and every chapter. ❤️')">
+      <div class="hm-icon">🌙</div><h3>For our future</h3><p>Tap to open...</p>
+    </div>
+    <div class="heart-message" onclick="messagePop('🎀','If I could give you one thing','If I could give you one thing in this world, I would give you the ability to see yourself through my eyes — just for a moment. Then you would understand how precious, beautiful, lovable and irreplaceable you really are. 💗')">
+      <div class="hm-icon">🎀</div><h3>If I could give you one thing</h3><p>Tap to open...</p>
+    </div>
+  </div>
+</section>
+
+<section class="crochet-section">
+  <div class="title"><span>🧶🌷</span><h2>A little crochet bouquet for you</h2><p>It never fades, never wilts, and it was made especially for you. 💗</p></div>
+  <div class="bouquet-card">
+    <div class="bouquet-stage" onclick="openBouquet()">
+      <div class="bouquet-wrap">
+        <div class="stem s1"></div><div class="stem s2"></div><div class="stem s3"></div><div class="stem s4"></div><div class="stem s5"></div>
+        <div class="leaf l1"></div><div class="leaf l2"></div><div class="leaf l3"></div>
+        <div class="crochet-flower flower1">🌸</div>
+        <div class="crochet-flower flower2">🌷</div>
+        <div class="crochet-flower flower3">🌼</div>
+        <div class="crochet-flower flower4">🌺</div>
+        <div class="crochet-flower flower5">🌹</div>
+        <div class="bouquet-paper"></div>
+        <div class="bouquet-ribbon"></div>
+        <div class="bouquet-tag">For Prassu ❤️</div>
+      </div>
+    </div>
+    <p id="bouquetMessage" class="bouquet-note">Tap the bouquet to receive your flowers. 🧶💐</p>
+  </div>
+</section>
+
+<section>
+  <div class="title"><span>🔗</span><h2>Our little friendship keychain</h2><p>Tap it — it has a tiny surprise for you. 💗</p></div>
+  <div class="card">
+    <div class="keychain-stage">
+      <div class="keychain" onclick="openKeychain()">
+        <div class="ring"></div>
+        <div class="chain"></div>
+        <div class="charm left">💗</div>
+        <div class="charm right">🎀</div>
+      </div>
+    </div>
+    <div id="keychainMessage">
+      <h3 class="keychain-name">Ramya ❤️ Prassu</h3>
+      <p class="keychain-caption">One little keychain. Two little charms. One friendship I never want to lose.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="title"><span>🎵</span><h2>Our Song — Belong Together</h2><p>Press play and explore the rest of our little world. 💗</p></div>
+  <div class="card">
+    <div style="font-size:4rem">🎧💗🎶</div>
+    <h2 class="script" style="font-size:2.5rem">Belong Together</h2>
+    <p style="line-height:1.7">Because some songs just feel like a friendship. This one is ours. ❤️</p>
+    <a href="https://music.youtube.com/watch?v=Q0ft9ieeAuo" target="_blank" rel="noopener noreferrer" style="display:inline-block;text-decoration:none">
+      <button type="button">▶ Play our song 🎵</button>
+    </a>
+    <p class="small" style="margin-top:16px">Opens the song in YouTube Music.</p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <div style="font-size:4rem">🌙</div>
+    <h2 class="script" style="font-size:3rem">And finally…</h2>
+    <p style="font-size:1.1rem;line-height:1.8">Prassu, I love you more than a birthday message can ever explain. I love the person you are, the way you make ordinary moments special, the memories we've made, the stupid laughs, the conversations, the comfort, and every little thing that makes you <i>you</i>.</p>
+    <p style="font-size:1.1rem;line-height:1.8">I hope this year gives you reasons to smile on the days you don't expect it. And I hope, through every version of life, I get to keep saying: <b>that's my best friend.</b> ❤️</p>
+    <button onclick="finalSurprise()">Open your last surprise 💗</button>
+  </div>
+</section>
+
+<footer>Made with an unreasonable amount of love by Ramya, especially for Prassu. ❤️</footer>
+</main>
+
+<div id="modal" class="modal hidden"><div class="modalbox"><div id="modalContent"></div><br><button onclick="closeModal()">Close with love 💗</button></div></div>
+
+<script>
+function hearts(n=10){for(let i=0;i<n;i++){setTimeout(()=>{let h=document.createElement('div');h.className='heart';h.textContent=['💗','💖','💕','✨','🌸'][Math.floor(Math.random()*5)];h.style.left=Math.random()*100+'vw';h.style.bottom='-30px';h.style.fontSize=(15+Math.random()*20)+'px';h.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),8500)},i*120)}}
+setInterval(()=>hearts(1),2500);
+function modal(x){document.getElementById('modalContent').innerHTML=x;document.getElementById('modal').classList.remove('hidden')}
+function closeModal(){document.getElementById('modal').classList.add('hidden')}
+function openLetter(type){
+ let title='',text='';
+ if(type==='main'){
+title='A handwritten letter for my Prassu 💌';
+text=`<div class="handwritten-letter">
+<p><b>My Dearest Prassu,</b></p>
+<p>Where do I even start? You mean the world to me. You're not just my best friend, you're my safe place, my person, my everything. I thank God every day for bringing you into my life.</p>
+<p>From our endless talks, silly fights, crazy laughter to those deep conversations — every moment with you is a memory I'll treasure forever. You're the kind of person who makes life so much better just by being in it.</p>
+<p>You're strong, beautiful, talented, kind, and one of the most precious souls I know. Never forget how special you are, okay? I'll always be here for you, no matter what. Through every up and down, I'll always hold your hand.</p>
+<p>I love you more than words can ever explain.</p>
+<pre class="love-art">${love_art}</pre>
+<p><b>Happy Birthday to the most amazing girl in my life.</b><br>
+I wish you all the happiness in the world, always. Keep smiling, keep shining, keep being YOU.<br>
+I love you endlessly, Prassu. 💗</p>
+<p style="text-align:right;font-size:1.7rem">Forever yours,<br><b>Ramya 💖</b></p>
+</div>`}
+ if(type==='sad'){title='Open this whenever you feel low 🌷';text='Hey. Breathe. You don't have to have everything figured out today. You are allowed to rest, cry, be confused and start again. And if you ever forget how special you are, come back here. Somewhere in this world, Ramya is cheering for you, believing in you and loving you exactly as you are. Now drink some water and give me a virtual hug. 🫂💗'}
+ if(type==='future'){title='A note for us, years from now 🌙';text='I hope future us still laughs at the same stupid things. I hope we still have stories that begin with “remember when…?” I hope life changes us in beautiful ways without taking away the friendship that made so many ordinary days feel special. Whatever happens, I hope we always find our way back to each other. ❤️'}
+ if(type==='handwritten'){
+   modal(`<div class="handwritten-letter">
+     <h3>To my Prassu, with all my love 💌</h3>
+     <div class="handwritten-text">
+       Hey my Prassu ❤️,<br><br>
+       I don't know if words can ever properly explain how much I love you and how much you mean to me. You are not just my best friend — you are one of those beautiful people who became a part of my heart without even asking. 💗<br><br>
+       I love your presence, our stupid conversations, our laughter, our memories, the little things only we understand, and every version of us that we've been through together. I love you for simply being <b>you</b>.<br><br>
+       Whenever life gets difficult, I want you to remember that you will always have me. I'll be there to celebrate your happiest moments, listen to your random stories, laugh at your nonsense, and hold your hand through the difficult days too.<br><br>
+       So here's a tiny piece of my heart written just for you:
+     </div>
+     <div class="love-art">                     I                         I
+                love u                love u
+             I love you I l     I love you I l
+     I love you    I love you     I love you
+  I love you             you            I love you
+  I love you                                I love you
+   I love you                             I love you
+      I love you                       I love you
+        I love you                   I love you
+            I love you           I love you
+                    I love you I love
+                          you I love
+                            💖you❤︎
+                                 💗</div>
+     <div class="handwritten-text">
+       And if I could give you one thing for your birthday, it would be the ability to see yourself through my eyes — so you could see just how precious, lovable and special you really are. 🥹💗<br><br>
+       Happy Birthday, my beautiful best friend. May you always have reasons to smile, dreams to chase, and people around you who love you as much as you deserve.<br><br>
+       I love you. More than these little words can say. ❤️
+     </div>
+     <div class="letter-sign">Forever your Ramya 💗</div>
+   </div>`);
+   return;
+ }
+ modal('<div style="font-size:3rem">💌</div><h2>'+title+'</h2>'+text);
+}
+function blow(){document.getElementById('flame').textContent='💨';document.getElementById('wishText').textContent='Wish sent into the universe! ✨';document.getElementById('blowMsg').textContent='Now may every beautiful thing find its way to you. 💗';confetti()}
+function gift(icon,text){modal('<div style="font-size:5rem">'+icon+'</div><h2>Your surprise gift 🎁</h2><p style="font-size:1.1rem;line-height:1.7">'+text+'</p>')}
+function pop(icon){for(let i=0;i<10;i++){let s=document.createElement('div');s.className='spark';s.textContent=icon;s.style.left='50%';s.style.top='50%';s.style.setProperty('--x',(Math.random()*260-130)+'px');s.style.setProperty('--y',(Math.random()*260-130)+'px');document.body.appendChild(s);setTimeout(()=>s.remove(),1000)}}
+function confetti(){for(let i=0;i<35;i++)setTimeout(()=>pop(['💗','✨','🎀','🌸','🎂'][i%5]),i*25)}
+
+
+
+function messagePop(icon,title,text){
+  modal('<div style="font-size:3.5rem">'+icon+'</div><h2>'+title+'</h2><p style="font-family:Caveat,cursive;font-size:1.55rem;line-height:1.4;text-align:left;background:#fff7df;padding:24px;border-radius:16px">'+text+'</p><p class="script" style="font-size:1.7rem">Always your Ramya ❤️</p>');
+  confetti();
+}
+
+function openBouquet(){
+  const msg=document.getElementById('bouquetMessage');
+  msg.innerHTML='💐 <b>For my Prassu:</b> These little crochet flowers are a tiny reminder that my love for you is made to last. No matter how many seasons pass, you will always have a bouquet waiting in my heart. ❤️';
+  document.querySelectorAll('.crochet-flower').forEach((f,i)=>{f.classList.remove('bloom');setTimeout(()=>f.classList.add('bloom'),i*90)});
+  confetti();
+}
+
+
+function updateBirthdayCountdown(){
+  const now=new Date();
+  let target=new Date(now.getFullYear(),7,17,0,0,0);
+  if(now>=target) target=new Date(now.getFullYear()+1,7,17,0,0,0);
+  const diff=target-now;
+  const d=Math.floor(diff/86400000);
+  const h=Math.floor((diff%86400000)/3600000);
+  const m=Math.floor((diff%3600000)/60000);
+  const s=Math.floor((diff%60000)/1000);
+  document.getElementById('cdDays').textContent=String(d).padStart(2,'0');
+  document.getElementById('cdHours').textContent=String(h).padStart(2,'0');
+  document.getElementById('cdMinutes').textContent=String(m).padStart(2,'0');
+  document.getElementById('cdSeconds').textContent=String(s).padStart(2,'0');
+  const status=document.getElementById('birthdayStatus');
+  if(now.getMonth()===7 && now.getDate()===17){
+    status.textContent="🎂 It's Prassu's birthday! Happy Birthday, birthday girl! 💗";
+    document.getElementById('birthdayCountdown').classList.add('hidden');
+  }else{
+    status.textContent="Counting down to August 17 💗";
+  }
+}
+updateBirthdayCountdown();
+setInterval(updateBirthdayCountdown,1000);
+
+function openKeychain(){
+  const box=document.getElementById('keychainMessage');
+  box.classList.add('unlock-pop');
+  box.innerHTML='<div style="font-size:3rem">🔑💗🎀</div><h3 class="keychain-name">You unlocked our friendship keychain!</h3><p class="keychain-caption">No matter where we go or how much life changes, you will always have a special place in my heart. If friendship had a key, I would give you the only copy. ❤️</p>';
+  confetti();
+  setTimeout(()=>box.classList.remove('unlock-pop'),700);
+}
+
+function finalSurprise(){confetti();setTimeout(()=>modal('<div style="font-size:5rem">🎂🎀💗✨</div><h2 class="script" style="font-size:3rem">Happy Birthday, Prassu!</h2><p style="font-size:1.2rem">You are loved. You are precious. You are my best friend. And this is only the beginning of another beautiful chapter. ❤️</p><p class="script" style="font-size:2rem">Forever your Ramya 💗</p>'),700)}
+</script>
+</body>
+</html>
